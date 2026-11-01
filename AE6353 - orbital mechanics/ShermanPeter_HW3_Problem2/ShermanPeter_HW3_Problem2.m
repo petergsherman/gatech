@@ -183,23 +183,24 @@ function [v1, v2] = lambert(r1, r2, dt, swlw, mu)
     
     i = 0;
     iterate = true;
-    while iterate
-        i = i + 1;
 
-        %computing deltaTheta with quadrant check
-        deltaTheta = acos(dot(r1, r2)/(vecnorm(r1) * vecnorm(r2)));
-        if swlw == 1
-            deltaTheta = 2*pi - deltaTheta;
-        end
+    %computing deltaTheta with quadrant check
+    deltaTheta = acos(dot(r1, r2)/(vecnorm(r1) * vecnorm(r2)));
+    if swlw == 1
+        deltaTheta = 2*pi - deltaTheta;
+    end
            
 
-        %calculate k, l, and m
-        mag_r1 = vecnorm(r1);
-        mag_r2 = vecnorm(r2);
-        k = (mag_r1) * (mag_r2) * (1 - cos(deltaTheta));
-        l = mag_r1 + mag_r2;
-        m = (mag_r1) * (mag_r2) * (1 + cos(deltaTheta));
-    
+    %calculate k, l, and m
+    mag_r1 = vecnorm(r1);
+    mag_r2 = vecnorm(r2);
+    k = (mag_r1) * (mag_r2) * (1 - cos(deltaTheta));
+    l = mag_r1 + mag_r2;
+    m = (mag_r1) * (mag_r2) * (1 + cos(deltaTheta));
+
+    while iterate
+        i = i + 1;
+            
         if i == 1
             %guess P
             p_min = k/(l + sqrt(2*m));
