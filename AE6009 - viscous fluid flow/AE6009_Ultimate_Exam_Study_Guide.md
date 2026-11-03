@@ -1,3 +1,9 @@
+---
+title: AE6009_Ultimate_Exam_Study_Guide
+type: note
+permalink: brain/ae6009-viscous-fluid-flow/ae6009-ultimate-exam-study-guide
+---
+
 # AE 6009: Ultimate Fluid Mechanics Exam Study Guide
 
 > **Exam:** 75 minutes | **Concepts:** 3–4 questions, 25% | **Analytical:** 2–3 problems, 75%  

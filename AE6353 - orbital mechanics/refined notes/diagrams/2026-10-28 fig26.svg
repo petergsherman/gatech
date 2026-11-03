@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 115" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-size="16" font-style="italic">
+  <defs><marker id="ak" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="black"/></marker><marker id="ar" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#d93025"/></marker><marker id="ab" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#188038"/></marker></defs>
+  <rect width="190" height="115" fill="white"/>
+  <line x1="150" y1="40" x2="33" y2="40" stroke="black" stroke-width="1.5" marker-end="url(#ak)"/>
+  <line x1="92" y1="95" x2="33" y2="43" stroke="black" stroke-width="1.5" marker-end="url(#ak)"/>
+  <line x1="92" y1="95" x2="148" y2="43" stroke="black" stroke-width="1.5" marker-end="url(#ak)"/>
+  <text x="90" y="30" fill="black" font-size="15" text-anchor="middle">V̄<tspan dy="4" font-size="70%">p</tspan></text>
+  <text x="40" y="84" fill="black" font-size="14">V̄<tspan dy="4" font-size="70%">1</tspan><tspan dy="-10" font-size="70%">−</tspan></text>
+  <text x="122" y="82" fill="black" font-size="14">V̄<tspan dy="4" font-size="70%">∞</tspan><tspan dy="-10" font-size="70%">−</tspan></text>
+
+</svg>

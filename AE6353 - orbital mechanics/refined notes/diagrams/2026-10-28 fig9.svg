@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 215" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-size="16" font-style="italic">
+  <defs><marker id="ak" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="black"/></marker><marker id="ar" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#d93025"/></marker><marker id="ab" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#188038"/></marker></defs>
+  <rect width="400" height="215" fill="white"/>
+  <g transform="translate(-40,-470)">
+  <line x1="105" y1="632" x2="105" y2="495" stroke="black" stroke-width="1.3" marker-end="url(#ak)"/>
+  <line x1="55" y1="632" x2="322" y2="632" stroke="black" stroke-width="1.3" marker-end="url(#ak)"/>
+  <text x="70" y="516" fill="black" font-size="14">ΔV</text>
+  <line x1="68" y1="520" x2="92" y2="520" stroke="black" stroke-width="1"/>
+  <text x="74" y="536" fill="black" font-size="14">V<tspan dy="4" font-size="70%">1</tspan></text>
+  <text x="324" y="650" fill="black">R</text>
+  <line x1="148" y1="537" x2="148" y2="632" stroke="black" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="148" y="665" fill="black" font-size="13" text-anchor="middle">R=11.94</text>
+  <path d="M 105,632 C 118,600 132,555 148,537 C 175,515 205,522 235,538 C 260,552 285,558 305,558" fill="none" stroke="#d93025" stroke-width="2"/>
+  <path d="M 122,497 C 130,515 138,528 148,537 C 175,555 220,560 276,563" fill="none" stroke="#1a73e8" stroke-width="2"/>
+  <path d="M 112,505 C 125,525 138,535 148,537 C 170,542 190,542 200,540 C 215,525 250,520 300,512" fill="none" stroke="#188038" stroke-width="2"/>
+  <circle cx="148" cy="537" r="3.5" fill="black" stroke="black" stroke-width="1"/>
+  <text x="143" y="500" fill="#1a73e8" font-size="14">Biparabolic</text>
+  <text x="300" y="506" fill="#188038" font-size="14">Bi-elliptic</text>
+  <text x="328" y="552" fill="#d93025" font-size="15">Hohmann</text>
+  </g>
+
+</svg>

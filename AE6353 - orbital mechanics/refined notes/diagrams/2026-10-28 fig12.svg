@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-size="16" font-style="italic">
+  <defs><marker id="ak" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="black"/></marker><marker id="ar" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#d93025"/></marker><marker id="ab" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#188038"/></marker></defs>
+  <rect width="360" height="250" fill="white"/>
+  <path d="M 40,150 C 20,60 150,12 250,28 C 340,45 348,150 270,196 C 190,238 70,225 40,150 Z" fill="none" stroke="black" stroke-width="1.5"/>
+  <path d="M 70,160 C 62,115 110,92 140,102 C 175,112 175,170 130,190 C 100,200 75,185 70,160 Z" fill="none" stroke="black" stroke-width="1.5"/>
+  <path d="M 28,185 C 60,70 190,30 280,70 C 330,95 300,168 240,172 C 170,185 90,225 28,185 Z" fill="none" stroke="#1a73e8" stroke-width="1.6"/>
+  <path d="M 120,188 C 160,180 200,160 244,124" fill="none" stroke="#d93025" stroke-width="3"/>
+  <circle cx="78" cy="168" r="4" fill="black" stroke="black" stroke-width="1"/>
+  <line x1="120" y1="188" x2="154" y2="178" stroke="#188038" stroke-width="1.6" marker-end="url(#ag)"/>
+  <line x1="120" y1="188" x2="164" y2="162" stroke="#188038" stroke-width="1.6" marker-end="url(#ag)"/>
+  <line x1="154" y1="178" x2="164" y2="162" stroke="#188038" stroke-width="1.6" marker-end="url(#ag)"/>
+  <text x="126" y="202" fill="#188038" font-size="13">V̄<tspan dy="4" font-size="70%">1</tspan></text>
+  <text x="172" y="168" fill="#188038" font-size="13">ΔV̄<tspan dy="4" font-size="70%">1</tspan></text>
+  <text x="114" y="180" fill="#188038" font-size="13">V̄<tspan dy="4" font-size="70%">t1</tspan></text>
+  <line x1="244" y1="124" x2="258" y2="86" stroke="#188038" stroke-width="1.6" marker-end="url(#ag)"/>
+  <line x1="244" y1="124" x2="286" y2="102" stroke="#188038" stroke-width="1.6" marker-end="url(#ag)"/>
+  <line x1="258" y1="86" x2="286" y2="102" stroke="#188038" stroke-width="1.6" marker-end="url(#ag)"/>
+  <text x="236" y="102" fill="#188038" font-size="13">V̄<tspan dy="4" font-size="70%">2</tspan></text>
+  <text x="278" y="84" fill="#188038" font-size="13">ΔV̄<tspan dy="4" font-size="70%">2</tspan></text>
+  <text x="262" y="140" fill="#188038" font-size="13">V̄<tspan dy="4" font-size="70%">t2</tspan></text>
+
+</svg>

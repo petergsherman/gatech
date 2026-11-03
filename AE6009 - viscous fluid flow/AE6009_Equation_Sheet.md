@@ -1,3 +1,9 @@
+---
+title: AE6009_Equation_Sheet
+type: note
+permalink: brain/ae6009-viscous-fluid-flow/ae6009-equation-sheet
+---
+
 # AE6009 Viscous Fluid Flow: Equation Sheet
 ## 1. Dimensionless Numbers
 | Reynolds | Prandtl | Knudsen |

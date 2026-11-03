@@ -4,21 +4,33 @@
     "type": "split",
     "children": [
       {
-        "id": "b0bd4db44e7abd3a",
+        "id": "b54669086c133b1a",
         "type": "tabs",
         "children": [
           {
-            "id": "56dec32635df3832",
+            "id": "5bb256a819e8885a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AE6009 - viscous fluid flow/AE6009_Ultimate_Exam_Study_Guide.md",
+                "file": "AE6353 - orbital mechanics/exam1/AE6353 - Exam 2 Practice Questions.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AE6009_Ultimate_Exam_Study_Guide"
+              "title": "AE6353 - Exam 2 Practice Questions"
+            }
+          },
+          {
+            "id": "32eea142a571bd10",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "AE6353 - orbital mechanics/exam1/521e681a-8a27-4ea6-803f-cf0d9f61718c.jpg"
+              },
+              "icon": "lucide-image",
+              "title": "521e681a-8a27-4ea6-803f-cf0d9f61718c"
             }
           }
         ]
@@ -185,10 +197,33 @@
       "bases:Create new base": false
     }
   },
-  "active": "56dec32635df3832",
+  "active": "5bb256a819e8885a",
   "lastOpenFiles": [
-    "AE6009 - viscous fluid flow/AE6009_Equation_Sheet.md",
+    "Pasted image 20261102131520.png",
+    "AE6353 - orbital mechanics/exam1/521e681a-8a27-4ea6-803f-cf0d9f61718c.jpg",
+    "AE6353 - orbital mechanics/exam1/AE6353 - Exam 2 Practice Questions.md",
+    "AE6353 - orbital mechanics/exam1/32ca0470-bbce-4b43-b1ce-f638993248ea.jpg",
+    "AE6353 - orbital mechanics/exam1/8e939b4f-c39f-460a-85ed-62bdc558be48.jpg",
+    "AE6353 - orbital mechanics/exam1/1b317fb6-27fa-4314-a3d5-8f63ee55d081.jpg",
+    "AE6353 - orbital mechanics/exam1/AE6353_Equation_Sheet_Test2.pdf",
+    "AE6353 - orbital mechanics/exam1/eedac3b8-1851-46c2-bc47-809b5c123b9e.jpg",
+    "AE6353 - orbital mechanics/exam1/AE6353 - Exam 2 Context.md",
+    "AE6353 - orbital mechanics/AE6353 - Orbital Maneuvers Practice Problems.md",
+    "AE6353 - orbital mechanics/AE6353 - Running Notes.md",
+    "AE6353 - orbital mechanics/AE6353 - Orbital Perturbations Practice Problems.md",
+    "AE6353 - orbital mechanics/AE6353 - Orbital Perturbations Practice Problems.md.tmp.1364.2c19ec0e1815",
+    "AE6353 - orbital mechanics/refined notes/diagrams/2026-10-28 fig16.svg",
+    "AE6353 - orbital mechanics/refined notes/diagrams/2026-10-28 fig15.svg",
+    "AE6353 - orbital mechanics/refined notes/2026-10-28 refined notes.md.tmp.1364.0112dfccf069",
+    "AE6353 - orbital mechanics/refined notes/2026-10-28 refined notes.md",
+    "AE6353 - orbital mechanics/refined notes/2026-10-28 refined notes.md.tmp.1364.bd25bc365eb4",
+    "AE6353 - orbital mechanics/refined notes/diagrams/2026-10-28 fig12.svg",
+    "AE6353 - orbital mechanics/refined notes/diagrams/2026-10-28 fig11.svg",
+    "AE6353 - orbital mechanics/refined notes/diagrams/2026-10-28 fig10.svg",
+    "AE6353 - orbital mechanics/rough notes/10-28-2026 - om rough notes.pdf",
+    "AE6353 - orbital mechanics/10-28-2026 - om rough notes.pdf",
     "AE6009 - viscous fluid flow/AE6009_Ultimate_Exam_Study_Guide.md",
+    "AE6009 - viscous fluid flow/AE6009_Equation_Sheet.md",
     "AE6009 - viscous fluid flow/AE6009_Equation_Sheet (1).md",
     "AE6114 - fundamentals of solid mechanics/AE6114 - Exam 1 Study Guide.md",
     "AE6114 - fundamentals of solid mechanics/AE 6114 - Fall 2022 - Exam 1 - Problem.pdf",
@@ -197,25 +232,8 @@
     "AE6353 - orbital mechanics/AE6353_Equation_Sheet_Test1.pdf",
     "AE6114 - fundamentals of solid mechanics/HW2_AE6114_Problems - 2024.pdf",
     "AE6114 - fundamentals of solid mechanics/Topic3_Practice_AE6114 - Problems.pdf",
-    "HW2_AE6114_Problems - 2024.pdf",
-    "AE6114 - fundamentals of solid mechanics/Topic4_Practice_AE6114 - Problems.pdf",
-    "AE 6114 - Fall 2022 - Exam 1 - Problem.pdf",
-    "Topic4_Practice_AE6114 - Problems.pdf",
-    "Topic3_Practice_AE6114 - Problems.pdf",
-    "AE6353 - orbital mechanics/AE6353 - Running Notes.md",
     "AE6353 - orbital mechanics/AE6353 - Test 1 Study Guide.md",
-    "AE6353 - orbital mechanics/AE6353 - Test 1 Study Guide.md.tmp.23336.3bcf43c2736a",
     "AE6353 - orbital mechanics/refined notes/2026-09-28 refined notes.md",
-    "AE6353 - orbital mechanics/refined notes/diagrams/2026-09-28 fig10.svg",
-    "AE6353 - orbital mechanics/refined notes/diagrams/2026-09-28 fig9.svg",
-    "AE6353 - orbital mechanics/refined notes/diagrams/2026-09-28 fig8.svg",
-    "AE6353 - orbital mechanics/refined notes/diagrams/2026-09-28 fig7.svg",
-    "AE6353 - orbital mechanics/refined notes/diagrams/2026-09-28 fig6.svg",
-    "AE6353 - orbital mechanics/refined notes/diagrams/2026-09-28 fig5.svg",
-    "AE6353 - orbital mechanics/refined notes/diagrams/2026-09-28 fig4.svg",
-    "AE6353 - orbital mechanics/refined notes/diagrams/2026-09-28 fig3.svg",
-    "AE6353 - orbital mechanics/refined notes/diagrams/2026-09-28 fig2.svg",
-    "AE6353 - orbital mechanics/refined notes/diagrams/2026-09-28 fig1.svg",
     "AE6353 - orbital mechanics/refined notes/2026-09-14 refined notes.md",
     "AE6353 - orbital mechanics/refined notes/2026-08-31 refined notes.md",
     "E - Starting equation.md",

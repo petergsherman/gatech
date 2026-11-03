@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 215" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-size="16" font-style="italic">
+  <defs><marker id="ak" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="black"/></marker><marker id="ar" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#d93025"/></marker><marker id="ab" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#188038"/></marker></defs>
+  <rect width="300" height="215" fill="white"/>
+  <line x1="100" y1="15" x2="290" y2="205" stroke="black" stroke-width="1.4"/>
+  <line x1="100" y1="195" x2="290" y2="5" stroke="black" stroke-width="1.4"/>
+  <path d="M 103.1,32.5 L 109.9,40.9 L 115.9,48.6 L 121.2,55.7 L 125.8,62.4 L 129.8,68.6 L 133.1,74.4 L 135.9,80.0 L 138.1,85.3 L 139.8,90.4 L 141.0,95.3 L 141.8,100.2 L 142.0,105.0 L 141.8,109.8 L 141.0,114.7 L 139.8,119.6 L 138.1,124.7 L 135.9,130.0 L 133.1,135.6 L 129.8,141.4 L 125.8,147.6 L 121.2,154.3 L 115.9,161.4 L 109.9,169.1 L 103.1,177.5" fill="none" stroke="#d93025" stroke-width="2"/>
+  <circle cx="122.11774900609143" cy="105" r="9" fill="black" stroke="black" stroke-width="1"/>
+  <line x1="108.11774900609143" y1="105" x2="70.11774900609143" y2="105" stroke="black" stroke-width="1.4" marker-end="url(#ak)"/>
+  <text x="70.11774900609143" y="127" fill="black" font-size="15">V̄<tspan dy="4" font-size="70%">p</tspan></text>
+  <text x="67.08853276843001" y="199.45414505978428" fill="#d93025" font-size="14">V̄<tspan dy="4" font-size="70%">∞</tspan><tspan dy="-10" font-size="60%">−</tspan></text>
+  <text x="67.08853276843001" y="24.54585494021572" fill="#d93025" font-size="14">V̄<tspan dy="4" font-size="70%">∞</tspan><tspan dy="-10" font-size="60%">+</tspan></text>
+
+</svg>
