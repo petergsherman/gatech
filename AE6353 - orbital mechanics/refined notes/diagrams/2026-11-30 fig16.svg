@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="221" viewBox="80 775 195 295" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="80" y="775" width="195" height="295" fill="white"/>
+<path d="M 117,877 L 190,820 L 242,788 L 230,972 L 117,1056 Z" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 125,968 C 170,925 200,915 236,885" fill="none" stroke="black" stroke-width="2"/>
+<circle cx="117" cy="974" r="18" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="236" cy="883" r="5" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="215" cy="880" r="35" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
+<line x1="208" y1="890" x2="222" y2="904" stroke="black" stroke-width="2"/>
+<line x1="208" y1="904" x2="222" y2="890" stroke="black" stroke-width="2"/>
+<line x1="217" y1="851" x2="182" y2="854" stroke="#d93025" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="217" y1="846" x2="217" y2="855" stroke="#d93025" stroke-width="2"/>
+<line x1="207" y1="915" x2="252" y2="913" stroke="#d93025" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="215" y1="915" x2="215" y2="922" stroke="#d93025" stroke-width="2"/>
+</svg>

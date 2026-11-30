@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="315" height="190" viewBox="190 415 420 253" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="190" y="415" width="420" height="253" fill="white"/>
+<path d="M 251,467 H 462 V 546 H 251 Z" fill="none" stroke="#d93025" stroke-width="2"/>
+<path d="M 287,490 H 387 V 535 H 287 Z" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 387,490 L 447,512 L 387,535" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 287,500 L 273,491 L 270,538 L 287,527" fill="none" stroke="black" stroke-width="2"/>
+<line x1="298" y1="535" x2="298" y2="557" stroke="black" stroke-width="2"/>
+<line x1="306" y1="535" x2="306" y2="557" stroke="black" stroke-width="2"/>
+<line x1="369" y1="535" x2="369" y2="557" stroke="black" stroke-width="2"/>
+<line x1="380" y1="535" x2="380" y2="557" stroke="black" stroke-width="2"/>
+<line x1="221" y1="558" x2="460" y2="558" stroke="black" stroke-width="2"/>
+<line x1="246" y1="565" x2="232" y2="582" stroke="black" stroke-width="1.5"/>
+<line x1="268" y1="565" x2="254" y2="582" stroke="black" stroke-width="1.5"/>
+<line x1="290" y1="565" x2="276" y2="582" stroke="black" stroke-width="1.5"/>
+<line x1="312" y1="565" x2="298" y2="582" stroke="black" stroke-width="1.5"/>
+<line x1="334" y1="565" x2="320" y2="582" stroke="black" stroke-width="1.5"/>
+<line x1="356" y1="565" x2="342" y2="582" stroke="black" stroke-width="1.5"/>
+<line x1="378" y1="565" x2="364" y2="582" stroke="black" stroke-width="1.5"/>
+<line x1="400" y1="565" x2="386" y2="582" stroke="black" stroke-width="1.5"/>
+<line x1="422" y1="565" x2="408" y2="582" stroke="black" stroke-width="1.5"/>
+<line x1="444" y1="565" x2="430" y2="582" stroke="black" stroke-width="1.5"/>
+<line x1="466" y1="565" x2="452" y2="582" stroke="black" stroke-width="1.5"/>
+<line x1="228" y1="506" x2="266" y2="502" stroke="black" stroke-width="1.5"/>
+<line x1="228" y1="519" x2="266" y2="515" stroke="black" stroke-width="1.5"/>
+<line x1="228" y1="531" x2="266" y2="527" stroke="black" stroke-width="1.5"/>
+<line x1="253" y1="498" x2="253" y2="530" stroke="#1a73e8" stroke-width="4"/>
+<path d="M 241,442 C 240,462 247,478 252,498" fill="none" stroke="#1a73e8" stroke-width="1.5"/>
+<text x="240" y="437" fill="#1a73e8" font-size="22" text-anchor="start"><tspan dy="0">A</tspan><tspan dy="5.5" font-size="15">e</tspan><tspan dy="-5.5">, P</tspan><tspan dy="5.5" font-size="15">e</tspan></text>
+<text x="443" y="446" fill="black" font-size="22" text-anchor="start"><tspan dy="0">P</tspan><tspan dy="5.5" font-size="15">a</tspan></text>
+<text x="474" y="483" fill="#d93025" font-size="22" text-anchor="start"><tspan dy="0">CV</tspan></text>
+<text x="207" y="492" fill="black" font-size="26" text-anchor="start"><tspan dy="0">ṁ</tspan></text>
+<text x="200" y="538" fill="black" font-size="22" text-anchor="start"><tspan dy="0">v</tspan><tspan dy="5.5" font-size="15">e</tspan></text>
+<line x1="521" y1="517" x2="568" y2="517" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<text x="576" y="534" fill="black" font-size="22" text-anchor="start"><tspan dy="0">x</tspan></text>
+<line x1="350" y1="621" x2="266" y2="619" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<text x="290" y="655" fill="black" font-size="22" text-anchor="start"><tspan dy="0">T (reaction force)</tspan></text>
+</svg>

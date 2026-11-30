@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="622" height="330" viewBox="30 165 830 440" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="30" y="165" width="830" height="440" fill="white"/>
+<text x="40" y="215" fill="black" font-size="22" text-anchor="start"><tspan dy="0">b = 0</tspan></text>
+<text x="115" y="262" fill="black" font-size="22" text-anchor="start"><tspan dy="0">a &lt; 0</tspan></text>
+<line x1="260" y1="188" x2="260" y2="325" stroke="black" stroke-width="2"/>
+<line x1="214" y1="289" x2="435" y2="289" stroke="black" stroke-width="2"/>
+<path d="M 282,176 C 305,250 350,288 434,289" fill="none" stroke="black" stroke-width="2"/>
+<text x="318" y="212" fill="black" font-size="22" text-anchor="start"><tspan dy="0">e</tspan><tspan dy="-8.8" font-size="15">λt</tspan></text>
+<text x="502" y="262" fill="black" font-size="22" text-anchor="start"><tspan dy="0">a &gt; 0</tspan></text>
+<line x1="628" y1="187" x2="627" y2="320" stroke="black" stroke-width="2"/>
+<line x1="571" y1="291" x2="773" y2="291" stroke="black" stroke-width="2"/>
+<path d="M 599,279 C 680,282 725,255 750,200" fill="none" stroke="black" stroke-width="2"/>
+<text x="95" y="380" fill="black" font-size="22" text-anchor="start"><tspan dy="0">b ≠ 0</tspan></text>
+<text x="105" y="455" fill="black" font-size="22" text-anchor="start"><tspan dy="0">a &lt; 0</tspan></text>
+<line x1="277" y1="429" x2="276" y2="587" stroke="black" stroke-width="2"/>
+<line x1="208" y1="506" x2="421" y2="506" stroke="black" stroke-width="2"/>
+<path d="M 240,483 C 250,455 280,445 290,462 C 296,500 285,540 300,545 C 315,570 330,550 338,515 C 350,470 375,470 382,495 C 390,525 405,520 415,503 L 431,497" fill="none" stroke="black" stroke-width="2"/>
+<text x="513" y="456" fill="black" font-size="22" text-anchor="start"><tspan dy="0">a &gt; 0</tspan></text>
+<line x1="623" y1="426" x2="623" y2="590" stroke="black" stroke-width="2"/>
+<line x1="565" y1="519" x2="779" y2="519" stroke="black" stroke-width="2"/>
+<path d="M 589,530 C 590,505 620,495 638,518 C 650,540 690,540 708,510 C 722,470 725,460 748,456 C 765,470 755,530 775,538 C 805,555 830,505 838,458" fill="none" stroke="black" stroke-width="2"/>
+</svg>

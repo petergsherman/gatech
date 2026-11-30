@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="259" height="131" viewBox="285 850 345 175" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="285" y="850" width="345" height="175" fill="white"/>
+<circle cx="334" cy="901" r="37" fill="none" stroke="black" stroke-width="2"/>
+<text x="321" y="908" fill="black" font-size="22" text-anchor="start"><tspan dy="0">m</tspan><tspan dy="5.5" font-size="15">1</tspan></text>
+<line x1="371" y1="902" x2="583" y2="904" stroke="black" stroke-width="2"/>
+<circle cx="419" cy="903" r="9" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="595" cy="904" r="12" fill="none" stroke="black" stroke-width="2"/>
+<text x="592" y="872" fill="black" font-size="22" text-anchor="start"><tspan dy="0">m</tspan><tspan dy="5.5" font-size="15">2</tspan></text>
+<line x1="419" y1="912" x2="414" y2="954" stroke="black" stroke-width="2"/>
+<text x="355" y="957" fill="black" font-size="22" text-anchor="start"><tspan dy="0">x</tspan><tspan dy="5.5" font-size="15">1</tspan></text>
+<text x="490" y="960" fill="black" font-size="22" text-anchor="start"><tspan dy="0">x</tspan><tspan dy="5.5" font-size="15">2</tspan></text>
+<path d="M 328,940 L 326,973 C 420,983 500,980 593,980" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 595,925 Q 598,960 592,978" fill="none" stroke="black" stroke-width="2"/>
+<text x="450" y="1010" fill="black" font-size="22" text-anchor="start"><tspan dy="0">r</tspan><tspan dy="5.5" font-size="15">12</tspan></text>
+</svg>

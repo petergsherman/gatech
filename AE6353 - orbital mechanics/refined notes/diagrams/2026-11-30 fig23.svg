@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="98" viewBox="40 870 240 130" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="40" y="870" width="240" height="130" fill="white"/>
+<path d="M 62,962 C 110,895 175,860 261,920" fill="none" stroke="black" stroke-width="2"/>
+<circle cx="154" cy="919" r="12" fill="black" stroke="black" stroke-width="1"/>
+<line x1="63" y1="960" x2="75" y2="943" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<text x="52" y="980" fill="black" font-size="22" text-anchor="start"><tspan dy="0">V</tspan><tspan dy="5.5" font-size="15">∞</tspan></text>
+</svg>

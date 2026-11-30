@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="251" viewBox="15 10 405 335" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="15" y="10" width="405" height="335" fill="white"/>
+<path d="M 25,98 Q 90,55 190,52 Q 320,55 400,115" fill="none" stroke="black" stroke-width="1.5" stroke-dasharray="4 10"/>
+<path d="M 60,193 Q 210,100 367,192" fill="none" stroke="black" stroke-width="2"/>
+<line x1="90" y1="182" x2="78" y2="204" stroke="black" stroke-width="1.5"/>
+<line x1="120" y1="169" x2="108" y2="191" stroke="black" stroke-width="1.5"/>
+<line x1="151" y1="160" x2="139" y2="182" stroke="black" stroke-width="1.5"/>
+<line x1="181" y1="154" x2="169" y2="176" stroke="black" stroke-width="1.5"/>
+<line x1="212" y1="152" x2="200" y2="174" stroke="black" stroke-width="1.5"/>
+<line x1="243" y1="154" x2="231" y2="176" stroke="black" stroke-width="1.5"/>
+<line x1="273" y1="159" x2="261" y2="181" stroke="black" stroke-width="1.5"/>
+<line x1="304" y1="169" x2="292" y2="191" stroke="black" stroke-width="1.5"/>
+<line x1="336" y1="181" x2="324" y2="203" stroke="black" stroke-width="1.5"/>
+<circle cx="303" cy="28" r="5" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="358" cy="80" r="8" fill="black" stroke="black" stroke-width="1"/>
+<line x1="194" y1="332" x2="301" y2="36" stroke="#d93025" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="194" y1="332" x2="354" y2="86" stroke="#d93025" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="356" y1="77" x2="308" y2="33" stroke="#d93025" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="358" y1="80" x2="382" y2="42" stroke="#1a73e8" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="358" y1="80" x2="321" y2="64" stroke="#1a73e8" stroke-width="2" marker-end="url(#ab)"/>
+<text x="335" y="45" fill="#d93025" font-size="22" text-anchor="start"><tspan dy="0">δr</tspan></text>
+<text x="390" y="46" fill="#1a73e8" font-size="22" text-anchor="start"><tspan dy="0">ê</tspan><tspan dy="5.5" font-size="15">r</tspan></text>
+<text x="314" y="92" fill="#1a73e8" font-size="22" text-anchor="start"><tspan dy="0">ê</tspan><tspan dy="5.5" font-size="15">t</tspan></text>
+<text x="212" y="212" fill="#d93025" font-size="22" text-anchor="start"><tspan dy="0">r̄</tspan></text>
+<text x="278" y="238" fill="#d93025" font-size="22" text-anchor="start"><tspan dy="0">r̄</tspan><tspan dy="5.5" font-size="15">c</tspan></text>
+<path d="M 224,248 Q 234,248 240,262" fill="none" stroke="#d93025" stroke-width="2"/>
+<text x="236" y="237" fill="#d93025" font-size="22" text-anchor="start"><tspan dy="0">δθ</tspan></text>
+</svg>

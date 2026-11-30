@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="394" height="240" viewBox="115 915 525 320" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="115" y="915" width="525" height="320" fill="white"/>
+<circle cx="270" cy="1063" r="141" fill="none" stroke="black" stroke-width="2"/>
+<circle cx="266" cy="1058" r="14" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="377" cy="971" r="5" fill="#1a73e8" stroke="#1a73e8" stroke-width="1"/>
+<path d="M 377,971 C 340,960 270,965 240,990 C 210,1010 205,1040 206,1070 C 208,1095 240,1135 330,1138 C 400,1138 460,1110 512,1080" fill="none" stroke="#1a73e8" stroke-width="2" marker-end="url(#ab)"/>
+<path d="M 377,971 C 395,985 400,1005 415,1018" fill="none" stroke="#1a73e8" stroke-width="2" marker-end="url(#ab)"/>
+<path d="M 205,1080 L 224,1103" fill="none" stroke="#1a73e8" stroke-width="2" marker-end="url(#ab)"/>
+<text x="426" y="1024" fill="#1a73e8" font-size="19" text-anchor="start"><tspan dy="0">Δv</tspan><tspan dy="4.8" font-size="13">1</tspan></text>
+<text x="188" y="1120" fill="#1a73e8" font-size="19" text-anchor="start"><tspan dy="0">Δv</tspan><tspan dy="4.8" font-size="13">2</tspan></text>
+<text x="505" y="1106" fill="#1a73e8" font-size="22" text-anchor="start"><tspan dy="0">V</tspan><tspan dy="5.5" font-size="15">∞</tspan></text>
+<path d="M 170,1167 C 190,1190 230,1215 300,1215 C 390,1213 460,1180 521,1141" fill="none" stroke="#d93025" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M 170,1167 L 202,1200" fill="none" stroke="#d93025" stroke-width="2" marker-end="url(#ar)"/>
+<text x="160" y="1198" fill="#d93025" font-size="19" text-anchor="start"><tspan dy="0">Δv</tspan></text>
+<text x="510" y="1170" fill="#d93025" font-size="22" text-anchor="start"><tspan dy="0">V</tspan><tspan dy="5.5" font-size="15">∞</tspan></text>
+<text x="505" y="998" fill="#d93025" font-size="28" text-anchor="start"><tspan dy="0">① direct</tspan></text>
+<text x="495" y="1032" fill="#1a73e8" font-size="28" text-anchor="start"><tspan dy="0">② Oberth</tspan></text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="285" height="188" viewBox="70 630 380 250" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="70" y="630" width="380" height="250" fill="white"/>
+<line x1="118" y1="685" x2="436" y2="685" stroke="#1a73e8" stroke-width="2"/>
+<line x1="80" y1="861" x2="423" y2="861" stroke="#1a73e8" stroke-width="2"/>
+<path d="M 373,654 C 330,700 300,730 270,762 C 235,800 200,845 137,862" fill="none" stroke="black" stroke-width="2"/>
+<line x1="122" y1="868" x2="137" y2="866" stroke="black" stroke-width="2"/>
+<line x1="130" y1="878" x2="137" y2="866" stroke="black" stroke-width="2"/>
+<path d="M 390,836 C 340,810 320,775 285,747 C 250,725 220,685 157,658" fill="none" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<path d="M 175,659 C 200,680 235,715 238,760 C 242,800 215,830 135,853" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 177,857 C 190,835 205,825 225,818" fill="none" stroke="black" stroke-width="2"/>
+<circle cx="194" cy="767" r="8" fill="black" stroke="black" stroke-width="1"/>
+<line x1="188" y1="767" x2="144" y2="767" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<text x="150" y="742" fill="black" font-size="22" text-anchor="start"><tspan dy="0">v</tspan><tspan dy="5.5" font-size="15">p</tspan></text>
+<path d="M 150,684 Q 155,668 172,666" fill="none" stroke="#188038" stroke-width="2"/>
+<text x="116" y="672" fill="#188038" font-size="22" text-anchor="start"><tspan dy="0">α</tspan><tspan dy="-8.8" font-size="15">+</tspan></text>
+<path d="M 102,859 Q 112,836 145,843" fill="none" stroke="#188038" stroke-width="2"/>
+<text x="100" y="828" fill="#188038" font-size="22" text-anchor="start"><tspan dy="0">α</tspan><tspan dy="-8.8" font-size="15">−</tspan></text>
+<text x="275" y="706" fill="black" font-size="28" text-anchor="start"><tspan dy="0">δ</tspan></text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="465" height="79" viewBox="45 915 620 105" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="45" y="915" width="620" height="105" fill="white"/>
+<line x1="68" y1="993" x2="636" y2="989" stroke="black" stroke-width="2"/>
+<circle cx="275" cy="983" r="28" fill="none" stroke="black" stroke-width="2"/>
+<circle cx="590" cy="994" r="17" fill="none" stroke="black" stroke-width="2"/>
+<circle cx="341" cy="988" r="7" fill="black" stroke="black" stroke-width="1"/>
+<line x1="342" y1="986" x2="346" y2="945" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="346" y1="988" x2="372" y2="988" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<text x="338" y="928" fill="black" font-size="18" text-anchor="start"><tspan dy="0">y</tspan></text>
+<text x="346" y="1012" fill="black" font-size="18" text-anchor="start"><tspan dy="0">x</tspan></text>
+<line x1="61" y1="984" x2="75" y2="998" stroke="#d93025" stroke-width="2"/>
+<line x1="61" y1="998" x2="75" y2="984" stroke="#d93025" stroke-width="2"/>
+<text x="68" y="968" fill="#d93025" font-size="22" text-anchor="middle"><tspan dy="0">L</tspan><tspan dy="5.5" font-size="15">3</tspan></text>
+<line x1="533" y1="983" x2="547" y2="997" stroke="#d93025" stroke-width="2"/>
+<line x1="533" y1="997" x2="547" y2="983" stroke="#d93025" stroke-width="2"/>
+<text x="540" y="967" fill="#d93025" font-size="22" text-anchor="middle"><tspan dy="0">L</tspan><tspan dy="5.5" font-size="15">1</tspan></text>
+<line x1="628" y1="983" x2="642" y2="997" stroke="#d93025" stroke-width="2"/>
+<line x1="628" y1="997" x2="642" y2="983" stroke="#d93025" stroke-width="2"/>
+<text x="635" y="967" fill="#d93025" font-size="22" text-anchor="middle"><tspan dy="0">L</tspan><tspan dy="5.5" font-size="15">2</tspan></text>
+</svg>

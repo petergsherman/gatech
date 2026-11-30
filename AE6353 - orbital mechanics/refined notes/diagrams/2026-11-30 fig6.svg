@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="518" height="92" viewBox="170 890 690 122" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="170" y="890" width="690" height="122" fill="white"/>
+<path d="M 180,929 H 289 V 973 H 180 Z" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 289,929 L 335,950 L 289,973" fill="none" stroke="black" stroke-width="2"/>
+<text x="282" y="914" fill="black" font-size="30" text-anchor="start"><tspan dy="0">m</tspan></text>
+<line x1="353" y1="958" x2="380" y2="958" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<text x="388" y="972" fill="black" font-size="22" text-anchor="start"><tspan dy="0">v</tspan></text>
+<path d="M 566,943 H 712 V 988 H 566 Z" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 712,943 L 758,965 L 712,988" fill="none" stroke="black" stroke-width="2"/>
+<text x="673" y="920" fill="black" font-size="22" text-anchor="start"><tspan dy="0">m + dm</tspan></text>
+<circle cx="517" cy="965" r="8" fill="none" stroke="black" stroke-width="2"/>
+<text x="473" y="936" fill="black" font-size="22" text-anchor="start"><tspan dy="0">−dm</tspan></text>
+<line x1="556" y1="968" x2="532" y2="968" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<text x="522" y="1002" fill="black" font-size="22" text-anchor="start"><tspan dy="0">v</tspan><tspan dy="5.5" font-size="15">e</tspan></text>
+<line x1="770" y1="962" x2="798" y2="962" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<text x="775" y="992" fill="black" font-size="22" text-anchor="start"><tspan dy="0">v + dv</tspan></text>
+</svg>

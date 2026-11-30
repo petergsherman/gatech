@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="210" viewBox="220 705 660 280" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="220" y="705" width="660" height="280" fill="white"/>
+<circle cx="272" cy="836" r="40" fill="none" stroke="black" stroke-width="2"/>
+<circle cx="673" cy="832" r="12" fill="none" stroke="black" stroke-width="2"/>
+<line x1="277" y1="832" x2="685" y2="831" stroke="black" stroke-width="2"/>
+<path d="M 596,830 C 598,780 610,722 645,720 C 668,722 668,735 662,750 C 645,790 630,800 630,830" fill="none" stroke="#d93025" stroke-width="2.5"/>
+<path d="M 596,830 C 585,880 600,910 612,960 C 625,978 655,972 663,950 C 660,935 640,930 636,910 C 628,880 628,850 630,830" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
+<path d="M 596,820 h 8 v 12 M 630,819 h 9 v 12" fill="none" stroke="black" stroke-width="1.5"/>
+<text x="718" y="782" fill="black" font-size="22" text-anchor="start"><tspan dy="0">(mirror image</tspan></text>
+<text x="768" y="820" fill="black" font-size="22" text-anchor="start"><tspan dy="0">and</tspan></text>
+<line x1="760" y1="828" x2="812" y2="828" stroke="black" stroke-width="1.5"/>
+<line x1="760" y1="833" x2="812" y2="833" stroke="black" stroke-width="1.5"/>
+<text x="745" y="862" fill="black" font-size="22" text-anchor="start"><tspan dy="0">periodic)</tspan></text>
+</svg>

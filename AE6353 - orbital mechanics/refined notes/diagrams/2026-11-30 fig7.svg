@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="232" viewBox="75 80 840 310" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="75" y="80" width="840" height="310" fill="white"/>
+<path d="M 110,99 H 406 V 173 H 110 Z" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 406,99 L 478,136.0 L 406,173" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 122,122 C 200,108 360,110 405,127 C 420,150 340,158 260,157 C 150,163 120,150 122,122 Z" fill="none" stroke="black" stroke-width="2"/>
+<text x="220" y="146" fill="black" font-size="22" text-anchor="start"><tspan dy="0">Propellant</tspan></text>
+<path d="M 601,96 H 852 V 154 H 601 Z" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 852,96 L 898,123.0 L 852,150" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 612,112 C 650,104 730,108 738,115 C 740,145 700,146 640,144 C 608,142 610,130 612,112 Z" fill="none" stroke="black" stroke-width="2"/>
+<text x="628" y="132" fill="black" font-size="19" text-anchor="start"><tspan dy="0">Propellant</tspan></text>
+<line x1="505" y1="121" x2="532" y2="119" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="516" y1="190" x2="515" y2="250" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<text x="536" y="222" fill="black" font-size="26" text-anchor="start"><tspan dy="0">staging</tspan></text>
+<path d="M 104,307 H 236 V 373 H 104 Z" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 238,307 H 366 V 373 H 238 Z" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 366,312 L 399,340.0 L 366,368" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 104,323 L 90,315 L 88,367 L 104,359" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 117,319 H 220 V 359 H 117 Z" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 248,321 H 346 V 359 H 248 Z" fill="none" stroke="black" stroke-width="2"/>
+<line x1="136" y1="326" x2="122" y2="352" stroke="black" stroke-width="2"/>
+<line x1="151" y1="326" x2="137" y2="352" stroke="black" stroke-width="2"/>
+<line x1="166" y1="326" x2="152" y2="352" stroke="black" stroke-width="2"/>
+<line x1="181" y1="326" x2="167" y2="352" stroke="black" stroke-width="2"/>
+<line x1="196" y1="326" x2="182" y2="352" stroke="black" stroke-width="2"/>
+<line x1="211" y1="326" x2="197" y2="352" stroke="black" stroke-width="2"/>
+<line x1="266" y1="328" x2="254" y2="350" stroke="black" stroke-width="2"/>
+<line x1="278" y1="328" x2="266" y2="350" stroke="black" stroke-width="2"/>
+<line x1="290" y1="328" x2="278" y2="350" stroke="black" stroke-width="2"/>
+<line x1="302" y1="328" x2="290" y2="350" stroke="black" stroke-width="2"/>
+<line x1="314" y1="328" x2="302" y2="350" stroke="black" stroke-width="2"/>
+<line x1="326" y1="328" x2="314" y2="350" stroke="black" stroke-width="2"/>
+<line x1="338" y1="328" x2="326" y2="350" stroke="black" stroke-width="2"/>
+<line x1="412" y1="349" x2="468" y2="346" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<path d="M 528,310 H 654 V 370 H 528 Z" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 540,322 H 634 V 352 H 540 Z" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 528,323 L 514,315 L 512,365 L 528,357" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 690,316 H 834 V 368 H 690 Z" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 836,318 L 880,344.0 L 836,370" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 690,328 L 676,320 L 674,364 L 690,356" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 695,332 H 830 V 360 H 695 Z" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 700,356 l 10,-16 l 3,14 l 12,-14 l 3,14 l 12,-14 l 4,14 l 13,-14 l 4,14 l 14,-14 l 4,14 l 15,-14 l 5,12" fill="none" stroke="black" stroke-width="2"/>
+</svg>

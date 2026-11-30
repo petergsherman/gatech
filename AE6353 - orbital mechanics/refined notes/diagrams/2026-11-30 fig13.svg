@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="465" height="424" viewBox="140 90 620 565" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="140" y="90" width="620" height="565" fill="white"/>
+<circle cx="425" cy="372" r="270" fill="none" stroke="black" stroke-width="2"/>
+<circle cx="412" cy="365" r="36" fill="none" stroke="black" stroke-width="2"/>
+<circle cx="695" cy="371" r="9" fill="black" stroke="black" stroke-width="1"/>
+<line x1="418" y1="371" x2="695" y2="371" stroke="black" stroke-width="2"/>
+<line x1="418" y1="371" x2="574" y2="148" stroke="black" stroke-width="2"/>
+<line x1="695" y1="371" x2="574" y2="148" stroke="black" stroke-width="2"/>
+<line x1="567" y1="141" x2="581" y2="155" stroke="#d93025" stroke-width="2"/>
+<line x1="567" y1="155" x2="581" y2="141" stroke="#d93025" stroke-width="2"/>
+<line x1="418" y1="371" x2="579" y2="587" stroke="black" stroke-width="2"/>
+<line x1="695" y1="371" x2="579" y2="587" stroke="black" stroke-width="2"/>
+<line x1="572" y1="580" x2="586" y2="594" stroke="#d93025" stroke-width="2"/>
+<line x1="572" y1="594" x2="586" y2="580" stroke="#d93025" stroke-width="2"/>
+<line x1="157" y1="351" x2="171" y2="365" stroke="#d93025" stroke-width="2"/>
+<line x1="157" y1="365" x2="171" y2="351" stroke="#d93025" stroke-width="2"/>
+<line x1="660" y1="364" x2="674" y2="378" stroke="#d93025" stroke-width="2"/>
+<line x1="660" y1="378" x2="674" y2="364" stroke="#d93025" stroke-width="2"/>
+<line x1="726" y1="365" x2="740" y2="379" stroke="#d93025" stroke-width="2"/>
+<line x1="726" y1="379" x2="740" y2="365" stroke="#d93025" stroke-width="2"/>
+<line x1="172" y1="357" x2="376" y2="364" stroke="black" stroke-width="1.5" stroke-dasharray="2 8"/>
+<line x1="704" y1="372" x2="724" y2="372" stroke="black" stroke-width="1.5" stroke-dasharray="2 5"/>
+<path d="M 421,343 L 427,308 C 520,295 640,300 732,312 L 740,345" fill="none" stroke="black" stroke-width="2"/>
+<text x="535" y="280" fill="black" font-size="20" text-anchor="start"><tspan dy="0">449,100 km</tspan></text>
+<text x="508" y="350" fill="black" font-size="20" text-anchor="start"><tspan dy="0">326,400 km</tspan></text>
+<text x="262" y="406" fill="black" font-size="20" text-anchor="start"><tspan dy="0">381,600 km</tspan></text>
+<text x="430" y="478" fill="black" font-size="20" text-anchor="start"><tspan dy="0">384,400 km</tspan></text>
+</svg>

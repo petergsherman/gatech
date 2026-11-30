@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="229" height="98" viewBox="80 560 305 130" font-family="'STIX Two Math','Cambria Math','Times New Roman',serif" font-style="italic">
+<defs><marker id="ak" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker><marker id="ar" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#d93025"/></marker><marker id="ab" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a73e8"/></marker><marker id="ag" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#188038"/></marker><marker id="ap" markerWidth="7" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#f28b82"/></marker></defs>
+<rect x="80" y="560" width="305" height="130" fill="white"/>
+<line x1="117" y1="676" x2="117" y2="619" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="117" y1="614" x2="188" y2="595" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="118" y1="676" x2="190" y2="597" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<text x="135" y="583" fill="black" font-size="22" text-anchor="start"><tspan dy="0">V̄</tspan><tspan dy="5.5" font-size="15">∞</tspan></text>
+<text x="88" y="652" fill="black" font-size="22" text-anchor="start"><tspan dy="0">V</tspan><tspan dy="5.5" font-size="15">E</tspan></text>
+<text x="163" y="650" fill="black" font-size="22" text-anchor="start"><tspan dy="0">V</tspan><tspan dy="5.5" font-size="15">t1</tspan></text>
+<line x1="357" y1="585" x2="331" y2="587" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="329" y1="589" x2="316" y2="618" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="356" y1="588" x2="314" y2="622" stroke="black" stroke-width="2" marker-end="url(#ak)"/>
+<text x="338" y="577" fill="black" font-size="18" text-anchor="start"><tspan dy="0">V</tspan><tspan dy="4.5" font-size="13">t2</tspan></text>
+<text x="298" y="600" fill="black" font-size="18" text-anchor="start"><tspan dy="0">V̄</tspan><tspan dy="4.5" font-size="13">∞</tspan></text>
+<text x="339" y="622" fill="black" font-size="18" text-anchor="start"><tspan dy="0">V</tspan><tspan dy="4.5" font-size="13">J</tspan></text>
+</svg>
